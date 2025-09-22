@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউট</title>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+<style>/* Watermark Center */
+body::after {
+    content: "SHAPON KUMAR RAY";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-30deg);
+    font-size: 100px; /* চাইলে বড় বা ছোট করতে পারো */
+    color: rgba(0,0,0,0.05); /* হালকা কালো */
+    z-index: 0;
+    pointer-events: none;
+    white-space: nowrap;
+    text-align: center;
+}
+* { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto',sans-serif; }
+body { line-height:1.6; color:#333; scroll-behavior:smooth; }
+
+/* Header & Nav */
+header { position:sticky; top:0; background:#004080; color:white; text-align:center; padding:15px 0; z-index:1000; }
+header h1 { font-size:2.5rem; }
+nav { margin-top:10px; }
+nav a { color:white; padding:10px 15px; display:inline-block; transition:0.3s; }
+nav a:hover { background:#0066cc; border-radius:5px; }
+
+/* Hero */
+.hero { background:url('https://images.unsplash.com/photo-1581091012184-9992a6c2f6f6?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover; height:90vh; display:flex; align-items:center; justify-content:center; text-align:center; color:black; background-blend-mode: darken; }
+.hero h2 { font-size:3rem; text-shadow: 2px 2px 8px rgba(255,255,255,0.7); }
+
+/* Sections */
+section { padding:60px 20px; max-width:1200px; margin:auto; }
+section h2 { text-align:center; margin-bottom:40px; color:#004080; font-size:2rem; }
+
+/* Grid & Cards */
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:20px; }
+.card { background:white; padding:20px; border-radius:10px; box-shadow:0 4px 12px rgba(0,0,0,0.1); transition:0.3s; }
+.card:hover { transform:translateY(-5px); box-shadow:0 8px 16px rgba(0,0,0,0.2); }
+
+/* Forms */
+form input, form textarea { width:100%; padding:10px; margin-bottom:15px; border:1px solid #ccc; border-radius:5px; }
+form textarea { resize:none; }
+button { background:#0066cc; color:white; padding:10px 20px; border:none; border-radius:5px; cursor:pointer; transition:0.3s; }
+button:hover { background:#004080; }
+
+/* Footer */
+footer { background:#004080; color:white; text-align:center; padding:20px 0; margin-top:40px; }
+
+/* Responsive */
+@media(max-width:768px){ .hero h2{ font-size:2rem; } nav a{ display:block; margin:5px 0; } }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+<h1>কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউট</h1>
+<nav>
+<a href="#home">হোম</a>
+<a href="#about">আমাদের সম্পর্কে</a>
+<a href="#courses">কোর্সসমূহ</a>
+<a href="#admission">ভর্তি/নোটিশ</a>
+<a href="#news">সংবাদ</a>
+<a href="#gallery">গ্যালারি</a>
+<a href="#contact">যোগাযোগ</a>
+</nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="home">
+<h2>স্বাগতম কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউটে!</h2>
+</section>
+
+<!-- About Section -->
+<section id="about">
+<h2>আমাদের সম্পর্কে</h2>
+<p style="text-align:center; max-width:800px; margin:auto;">কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউট শিক্ষার্থীদের উচ্চমানের শিক্ষা এবং দক্ষতা অর্জনের সুযোগ দেয়। আমাদের লক্ষ্য হলো সৃজনশীল ও দক্ষ প্রফেশনাল তৈরি করা।</p>
+
+<h3>ইতিহাস</h3>
+<p>প্রতিষ্ঠিত হয়েছিল শিক্ষার উৎকর্ষতা এবং প্রযুক্তিগত প্রশিক্ষণ বৃদ্ধির জন্য।</p>
+
+<h3>মিশন</h3>
+<p>শিক্ষার্থীদের দক্ষতা, সৃজনশীলতা এবং প্রফেশনাল আচরণে গড়ে তোলা।</p>
+
+<h3>ভিশন</h3>
+<p>একটি স্বনামধন্য প্রযুক্তি শিক্ষাপ্রতিষ্ঠান হিসেবে দেশের শিক্ষার মান উন্নয়ন করা।</p>
+</section>
+
+<!-- Courses Section -->
+<section id="courses">
+<h2>কোর্সসমূহ</h2>
+<div class="grid">
+<div class="card"><h3>কম্পিউটার টেকনোলজি</h3><p>কম্পিউটার হার্ডওয়্যার ও সফটওয়্যার শেখার জন্য।</p></div>
+<div class="card"><h3>ইলেকট্রনিক্স</h3><p>ইলেকট্রনিক ডিভাইস ও সার্কিট ডিজাইন শেখার জন্য।</p></div>
+<div class="card"><h3>মেকানিক্যাল</h3><p>মেশিন এবং যান্ত্রিক সিস্টেমের উপর ভিত্তি করে কোর্স।</p></div>
+</div>
+</section>
+
+<!-- Admission Section -->
+<section id="admission">
+<h2>ভর্তি / নোটিশ</h2>
+<p>২০২৫ সালের ভর্তি বিজ্ঞপ্তি প্রকাশিত হয়েছে। আবেদন শুরু হবে ১ অক্টোবর ২০২৫ থেকে।</p>
+<p>পরীক্ষার ফলাফল এবং অন্যান্য গুরুত্বপূর্ণ নোটিশ এখানে প্রকাশ করা হবে।</p>
+</section>
+
+<!-- News Section -->
+<section id="news">
+<h2>সংবাদ ও ইভেন্ট</h2>
+<div class="grid">
+<div class="card"><h3>ইনস্টিটিউট উৎসব</h3><p>বার্ষিক সাংস্কৃতিক অনুষ্ঠান ২৫ অক্টোবর অনুষ্ঠিত হবে।</p></div>
+<div class="card"><h3>নতুন ল্যাব ইনস্টলেশন</h3><p>কম্পিউটার ল্যাব সম্প্রসারিত হয়েছে নতুন সরঞ্জামের সাথে।</p></div>
+</div>
+</section>
+
+<!-- Gallery Section -->
+<section id="gallery">
+<h2>গ্যালারি</h2>
+<div class="grid">
+<div class="card"><img src="https://images.unsplash.com/photo-1573497491208-6b1acb260507?auto=format&fit=crop&w=800&q=80" alt="Campus" style="width:100%; border-radius:10px;"></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581093448797-c256c1c2d456?auto=format&fit=crop&w=800&q=80" alt="Lab" style="width:100%; border-radius:10px;"></div>
+<div class="card"><img src="https://images.unsplash.com/photo-1581093588401-9350c3d0281b?auto=format&fit=crop&w=800&q=80" alt="Classroom" style="width:100%; border-radius:10px;"></div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact">
+<h2>যোগাযোগ করুন</h2>
+<form>
+<input type="text" placeholder="আপনার নাম" required>
+<input type="email" placeholder="আপনার ইমেল" required>
+<textarea rows="5" placeholder="আপনার বার্তা" required></textarea>
+<button type="submit">পাঠান</button>
+</form>
+</section>
+
+<!-- Footer -->
+<footer>
+<p>&copy; 2025 কুড়িগ্রাম পলিটেকনিক ইনস্টিটিউট। সর্বস্বত্ব সংরক্ষিত।</p>
+</footer>
+
+</body>
+</html>
